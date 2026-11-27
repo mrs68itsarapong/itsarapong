@@ -1,0 +1,6 @@
+{
+  "name": "MindCheck ST-15 — ระบบประเมินด้านอารมณ์และความรู้สึก",
+  "description": "เว็บแอปพลิเคชันประเมินสุขภาพจิต 15 ข้อ (ST-5 & Emotional Wellbeing) พร้อมคำนวณคะแนนอัตโนมัติ แปลผล แสดงสถิติ และเชื่อมต่อฐานข้อมูล Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
